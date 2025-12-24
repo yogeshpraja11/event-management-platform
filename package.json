@@ -1,0 +1,26 @@
+{
+  "name": "event-management-platform",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "start": "node src/server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yogeshpraja11/event-management-platform.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/yogeshpraja11/event-management-platform/issues"
+  },
+  "homepage": "https://github.com/yogeshpraja11/event-management-platform#readme",
+  "description": "",
+  "devDependencies": {
+    "jest": "^30.2.0",
+    "nodemon": "^3.1.11",
+    "supertest": "^7.1.4"
+  }
+}
